@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lost_Reason__c</fullName>
+    <label>Lost Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Client Lost</fullName>
+                <default>false</default>
+                <label>Client Lost</label>
+            </value>
+            <value>
+                <fullName>Competitor</fullName>
+                <default>false</default>
+                <label>Competitor</label>
+            </value>
+            <value>
+                <fullName>Declined</fullName>
+                <default>false</default>
+                <label>Declined</label>
+            </value>
+            <value>
+                <fullName>Hourly Rate</fullName>
+                <default>false</default>
+                <label>Hourly Rate</label>
+            </value>
+            <value>
+                <fullName>Lost-Won</fullName>
+                <default>false</default>
+                <label>Lost-Won</label>
+            </value>
+            <value>
+                <fullName>Mobilization Charges</fullName>
+                <default>false</default>
+                <label>Mobilization Charges</label>
+            </value>
+            <value>
+                <fullName>Availability</fullName>
+                <default>false</default>
+                <label>Availability</label>
+            </value>
+            <value>
+                <fullName>Certififcation</fullName>
+                <default>false</default>
+                <label>Certififcation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

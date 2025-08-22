@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProductInterest__c</fullName>
+    <label>Product Interest</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Email Parser App</fullName>
+                <default>false</default>
+                <label>Email Parser App</label>
+            </value>
+            <value>
+                <fullName>Dynamic Related List App</fullName>
+                <default>false</default>
+                <label>Dynamic Related List App</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

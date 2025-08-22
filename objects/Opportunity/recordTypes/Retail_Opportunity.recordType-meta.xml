@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retail_Opportunity</fullName>
+    <active>true</active>
+    <businessProcess>B2B Sales Process</businessProcess>
+    <label>Retail Opportunity</label>
+    <picklistValues>
+        <picklist>Accommodation__c</picklist>
+        <values>
+            <fullName>Private Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quad Sharing Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Triple Sharing Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Twin Sharing Room</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DeliveryInstallationStatus__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yet to begin</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hosting_Preference__c</picklist>
+        <values>
+            <fullName>Cloud</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On Premise</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Undecided</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referrals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Social Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WhatsApp</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lost_Reason__c</picklist>
+        <values>
+            <fullName>Availability</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Certififcation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client Lost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Declined</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hourly Rate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost-Won</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobilization Charges</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Meal_Type__c</picklist>
+        <values>
+            <fullName>Non-Veg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Veg</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Interested__c</picklist>
+        <values>
+            <fullName>Dynamic Related List App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Parser App</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Referral_Source__c</picklist>
+        <values>
+            <fullName>Employee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reseller</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Search</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Training__c</picklist>
+        <values>
+            <fullName>100 Hour Yoga Teacher Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>200 Hour Yoga Teacher Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300 Hour Yoga Teacher Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>500 Hour Yoga Teacher Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prenatal Yoga TTC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sound Healing Course</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Customer - Downgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Customer - Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Customer - Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Customer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
